@@ -46,9 +46,13 @@ HOSPITAL-PATIENT-DATA-ANALYSIS-AND-INSIGHTS/
 
 ## 🚀 How to Use
 1. Clone this repository:  
+```
    git clone https://github.com/Nayann23/HOSPITAL-PATIENT-DATA-ANALYSIS-AND-INSIGHTS.git  
+```
 2. Open the Jupyter notebook:  
+```
    jupyter notebook hospital_patient_data_analysis.ipynb  
+```
 3. Run the notebook cells sequentially to reproduce the analysis and visualizations.
 
 ## 📌 Future Work
