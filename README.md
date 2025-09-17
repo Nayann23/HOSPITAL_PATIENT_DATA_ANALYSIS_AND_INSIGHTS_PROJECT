@@ -37,12 +37,6 @@ This project performs a comprehensive analysis of a hospital patient dataset to 
 - **Matplotlib & Seaborn** – Data visualization
 - **Jupyter Notebook** – Interactive analysis and documentation
 
-## 📂 Repository Structure
-HOSPITAL-PATIENT-DATA-ANALYSIS-AND-INSIGHTS/
-│
-├── hospital_patient_data_analysis.ipynb   # Main Jupyter notebook with analysis  
-├── README.md                              # Project documentation  
-
 
 ## 🚀 How to Use
 1. Clone this repository:  
@@ -54,13 +48,6 @@ HOSPITAL-PATIENT-DATA-ANALYSIS-AND-INSIGHTS/
    jupyter notebook hospital_patient_data_analysis.ipynb  
 ```
 3. Run the notebook cells sequentially to reproduce the analysis and visualizations.
-
-## 📌 Future Work
-- Extend the project to include predictive modeling:  
-  - Classification: Predict medications or test results based on patient attributes.  
-  - Regression: Predict billing amount based on demographic and admission features.  
-- Explore more real-world datasets with stronger correlations for actionable insights.  
-- Build an interactive dashboard to visualize patient trends dynamically.
 
 ## 🏷️ Author
 **Nayan**  
